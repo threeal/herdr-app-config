@@ -1,3 +1,10 @@
-.*
+*
 !.github/
+!.github/**
 !.gitignore
+!dprint.json
+!keys.json
+!lefthook.yaml
+!LICENSE
+!README.md
+!settings.json

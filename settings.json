@@ -1,0 +1,16 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": true
+  },
+  "font_size": 12,
+  "minimum_contrast": 1,
+  "layouts": {
+    "main": {
+      "pane_gaps": "off"
+    },
+    "main-top-toast": {
+      "pane_gaps": "off"
+    }
+  }
+}
