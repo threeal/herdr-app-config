@@ -4,7 +4,16 @@
 !.gitignore
 !dprint.json
 !keys.json
+!layouts/
+!layouts/main-top-toast.json
 !lefthook.yaml
 !LICENSE
+!mods/
+!mods/toast-stack/
+!mods/toast-stack/main.js
+!mods/toast-stack/mod.json
+!mods/toast-top/
+!mods/toast-top/main.js
+!mods/toast-top/mod.json
 !README.md
 !settings.json
